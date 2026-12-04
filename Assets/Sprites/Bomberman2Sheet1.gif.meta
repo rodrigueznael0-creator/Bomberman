@@ -1,0 +1,2366 @@
+fileFormatVersion: 2
+guid: b12f9796e61e09e429425a4f69cfcd83
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6672402446214207631
+    second: Bomberman2Sheet1_0
+  - first:
+      213: -5451605610735063146
+    second: Bomberman2Sheet1_1
+  - first:
+      213: 6008511022458397178
+    second: Bomberman2Sheet1_2
+  - first:
+      213: -6232451128122807219
+    second: Bomberman2Sheet1_3
+  - first:
+      213: -6448942676116915744
+    second: Bomberman2Sheet1_4
+  - first:
+      213: 8711183985869169430
+    second: Bomberman2Sheet1_5
+  - first:
+      213: -5833197302169186556
+    second: Bomberman2Sheet1_6
+  - first:
+      213: 444872777212557312
+    second: Bomberman2Sheet1_7
+  - first:
+      213: 7746213271600802977
+    second: Bomberman2Sheet1_8
+  - first:
+      213: 1586418666858152454
+    second: Bomberman2Sheet1_9
+  - first:
+      213: -29080252603635619
+    second: Bomberman2Sheet1_10
+  - first:
+      213: 5903662216003280139
+    second: Bomberman2Sheet1_11
+  - first:
+      213: -4781322125027849301
+    second: Bomberman2Sheet1_12
+  - first:
+      213: -4658118022461017445
+    second: Bomberman2Sheet1_13
+  - first:
+      213: 7022199972006614910
+    second: Bomberman2Sheet1_14
+  - first:
+      213: 8797442678244831995
+    second: Bomberman2Sheet1_15
+  - first:
+      213: 2205746586058251361
+    second: Bomberman2Sheet1_16
+  - first:
+      213: 4739211743083888383
+    second: Bomberman2Sheet1_17
+  - first:
+      213: 6621866611571803918
+    second: Bomberman2Sheet1_18
+  - first:
+      213: -6354727328911778403
+    second: Bomberman2Sheet1_19
+  - first:
+      213: 3171538844381666972
+    second: Bomberman2Sheet1_20
+  - first:
+      213: 4194664505780889975
+    second: Bomberman2Sheet1_21
+  - first:
+      213: -7483871493873903237
+    second: Bomberman2Sheet1_22
+  - first:
+      213: -2853984613312859535
+    second: Bomberman2Sheet1_23
+  - first:
+      213: -6782656697058460330
+    second: Bomberman2Sheet1_24
+  - first:
+      213: -8960186792829315602
+    second: Bomberman2Sheet1_25
+  - first:
+      213: -9002446626710350346
+    second: Bomberman2Sheet1_26
+  - first:
+      213: -276612067761786832
+    second: Bomberman2Sheet1_27
+  - first:
+      213: -8610806691178888989
+    second: Bomberman2Sheet1_28
+  - first:
+      213: -2296476826249113660
+    second: Bomberman2Sheet1_29
+  - first:
+      213: -1920337442929037274
+    second: Bomberman2Sheet1_30
+  - first:
+      213: -2756578682967308529
+    second: Bomberman2Sheet1_31
+  - first:
+      213: 3531785546574697788
+    second: Bomberman2Sheet1_32
+  - first:
+      213: 3342353745226810473
+    second: Bomberman2Sheet1_33
+  - first:
+      213: 6417533865271045001
+    second: Bomberman2Sheet1_34
+  - first:
+      213: -5038956953296988736
+    second: Bomberman2Sheet1_35
+  - first:
+      213: -6412373237832205993
+    second: Bomberman2Sheet1_36
+  - first:
+      213: -3841149616803533101
+    second: Bomberman2Sheet1_37
+  - first:
+      213: -7688054592197763572
+    second: Bomberman2Sheet1_38
+  - first:
+      213: 1004693920209869147
+    second: Bomberman2Sheet1_39
+  - first:
+      213: 4955761242555726643
+    second: Bomberman2Sheet1_40
+  - first:
+      213: -4462680060017201370
+    second: Bomberman2Sheet1_41
+  - first:
+      213: -2866143641209476176
+    second: Bomberman2Sheet1_42
+  - first:
+      213: -2286243625153635977
+    second: Bomberman2Sheet1_43
+  - first:
+      213: 6991413292822383390
+    second: Bomberman2Sheet1_44
+  - first:
+      213: 3042794175756376528
+    second: Bomberman2Sheet1_45
+  - first:
+      213: 3742642753733349771
+    second: Bomberman2Sheet1_46
+  - first:
+      213: -4325601779255380
+    second: Bomberman2Sheet1_47
+  - first:
+      213: 4650944919906391772
+    second: Bomberman2Sheet1_48
+  - first:
+      213: -4942203461773820001
+    second: Bomberman2Sheet1_49
+  - first:
+      213: -1964588792407043512
+    second: Bomberman2Sheet1_50
+  - first:
+      213: -1416101697199715042
+    second: Bomberman2Sheet1_51
+  - first:
+      213: -7616859546871628776
+    second: Bomberman2Sheet1_52
+  - first:
+      213: 5971034279534863470
+    second: Bomberman2Sheet1_53
+  - first:
+      213: -3608058054360969851
+    second: Bomberman2Sheet1_54
+  - first:
+      213: 1562825118437028003
+    second: Bomberman2Sheet1_55
+  - first:
+      213: 8284860906900452966
+    second: Bomberman2Sheet1_56
+  - first:
+      213: 4867956242805687491
+    second: Bomberman2Sheet1_57
+  - first:
+      213: -88527430415822319
+    second: Bomberman2Sheet1_58
+  - first:
+      213: 1025438072945109918
+    second: Bomberman2Sheet1_59
+  - first:
+      213: -7843656356936273366
+    second: Bomberman2Sheet1_60
+  - first:
+      213: 3337705113318854655
+    second: Bomberman2Sheet1_61
+  - first:
+      213: -6386210226248631733
+    second: Bomberman2Sheet1_62
+  - first:
+      213: 44244683061105928
+    second: Bomberman2Sheet1_63
+  - first:
+      213: 7804546969629618316
+    second: Bomberman2Sheet1_64
+  - first:
+      213: 4359495773705556472
+    second: Bomberman2Sheet1_65
+  - first:
+      213: -5026821236803800255
+    second: Bomberman2Sheet1_66
+  - first:
+      213: 1187221795514320910
+    second: Bomberman2Sheet1_67
+  - first:
+      213: -3280447960570162231
+    second: Bomberman2Sheet1_68
+  - first:
+      213: -722843144452259137
+    second: Bomberman2Sheet1_69
+  - first:
+      213: 7372349477597917423
+    second: Bomberman2Sheet1_70
+  - first:
+      213: 1363807498404646547
+    second: Bomberman2Sheet1_71
+  - first:
+      213: 1368339185422375231
+    second: Bomberman2Sheet1_72
+  - first:
+      213: 21527820818970936
+    second: Bomberman2Sheet1_73
+  - first:
+      213: -3983415418476139226
+    second: Bomberman2Sheet1_74
+  - first:
+      213: 1331523906694549695
+    second: Bomberman2Sheet1_75
+  - first:
+      213: -3792358872808227871
+    second: Bomberman2Sheet1_76
+  - first:
+      213: -6809746096851531567
+    second: Bomberman2Sheet1_77
+  - first:
+      213: -7320106202152912769
+    second: Bomberman2Sheet1_78
+  - first:
+      213: 2317315051837324772
+    second: Bomberman2Sheet1_79
+  - first:
+      213: 1368589256102983327
+    second: Bomberman2Sheet1_80
+  - first:
+      213: -2634269406874975994
+    second: Bomberman2Sheet1_81
+  - first:
+      213: -4679175623812021619
+    second: Bomberman2Sheet1_82
+  - first:
+      213: 6560025190103600979
+    second: Bomberman2Sheet1_83
+  - first:
+      213: -9119157342197852573
+    second: Bomberman2Sheet1_84
+  - first:
+      213: 4849274457280771738
+    second: Bomberman2Sheet1_85
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_0
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 610
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17764fab35dd663a0800000000000000
+      internalID: -6672402446214207631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_1
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 610
+        width: 31
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69f2c94b4910854b0800000000000000
+      internalID: -5451605610735063146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_2
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 610
+        width: 31
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af1e6a2c0f4826350800000000000000
+      internalID: 6008511022458397178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_3
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 566
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4ce14c48b2e189a0800000000000000
+      internalID: -6232451128122807219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_4
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 566
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e9b135ddc0c086a0800000000000000
+      internalID: -6448942676116915744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_5
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 566
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 613adca6ea754e870800000000000000
+      internalID: 8711183985869169430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_6
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 566
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f407395f15c0fa0800000000000000
+      internalID: -5833197302169186556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_7
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 564
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 008feff0f618c2600800000000000000
+      internalID: 444872777212557312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_8
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 564
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1acae28ede3108b60800000000000000
+      internalID: 7746213271600802977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_9
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 533
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 602012f4f57140610800000000000000
+      internalID: 1586418666858152454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_10
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 533
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d58e4911aafa89ff0800000000000000
+      internalID: -29080252603635619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_11
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 533
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0d55caa1850ee150800000000000000
+      internalID: 5903662216003280139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_12
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 536
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: babcffc1cd455adb0800000000000000
+      internalID: -4781322125027849301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_13
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 536
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b92bd5d965a0b5fb0800000000000000
+      internalID: -4658118022461017445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_14
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 535
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7756395badd37160800000000000000
+      internalID: 7022199972006614910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_15
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 537
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf2f4a8418bc61a70800000000000000
+      internalID: 8797442678244831995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_16
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 537
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16c588e55d26c9e10800000000000000
+      internalID: 2205746586058251361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_17
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 537
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffeffdd88ff05c140800000000000000
+      internalID: 4739211743083888383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_18
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 505
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e07c1cc599895eb50800000000000000
+      internalID: 6621866611571803918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_19
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 505
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9d1fb3c9297fc7a0800000000000000
+      internalID: -6354727328911778403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_20
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 505
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ed8b286c1930c20800000000000000
+      internalID: 3171538844381666972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_21
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 507
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 779620bc421763a30800000000000000
+      internalID: 4194664505780889975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_22
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 508
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7959fe0782f32890800000000000000
+      internalID: -7483871493873903237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_23
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 508
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1727e018d1c9468d0800000000000000
+      internalID: -2853984613312859535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_24
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 507
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65df76a8ba92fd1a0800000000000000
+      internalID: -6782656697058460330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_25
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 507
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee51344c59507a380800000000000000
+      internalID: -8960186792829315602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_26
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 507
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f514817d72e01380800000000000000
+      internalID: -9002446626710350346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_27
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 479
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 030f8783ac6492cf0800000000000000
+      internalID: -276612067761786832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_28
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 479
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e0c9b6bfe4408880800000000000000
+      internalID: -8610806691178888989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_29
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 479
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cf41886e764120e0800000000000000
+      internalID: -2296476826249113660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_30
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 479
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 620355125479955e0800000000000000
+      internalID: -1920337442929037274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_31
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 479
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f07c156fa4aaeb9d0800000000000000
+      internalID: -2756578682967308529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_32
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 479
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c35917e0e3c630130800000000000000
+      internalID: 3531785546574697788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_33
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 478
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 964c0f1d50d626e20800000000000000
+      internalID: 3342353745226810473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_34
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 478
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98b25858c09af0950800000000000000
+      internalID: 6417533865271045001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_35
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 478
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c59f383957021ab0800000000000000
+      internalID: -5038956953296988736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_36
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 445
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7593acfa38ca207a0800000000000000
+      internalID: -6412373237832205993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_37
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 445
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de2c4956ce71bac0800000000000000
+      internalID: -3841149616803533101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_38
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 445
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0edd3ad41b8e4590800000000000000
+      internalID: -7688054592197763572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_39
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 447
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b599a1e1cc361fd00800000000000000
+      internalID: 1004693920209869147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_40
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 446
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33bbe26e79666c440800000000000000
+      internalID: 4955761242555726643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_41
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 446
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62fa47431206112c0800000000000000
+      internalID: -4462680060017201370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_42
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 404
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bbe6763b896938d0800000000000000
+      internalID: -2866143641209476176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_43
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 404
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77957b43981a540e0800000000000000
+      internalID: -2286243625153635977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_44
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 405
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1b4f94095d760160800000000000000
+      internalID: 6991413292822383390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_45
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 406
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d916927e2d2a3a20800000000000000
+      internalID: 3042794175756376528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_46
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 407
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b81577151c980f330800000000000000
+      internalID: 3742642753733349771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_47
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 408
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca7f18a53e1a0fff0800000000000000
+      internalID: -4325601779255380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_48
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 409
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd69dec43c97b8040800000000000000
+      internalID: 4650944919906391772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_49
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 409
+        width: 32
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9ff34de224c96bb0800000000000000
+      internalID: -4942203461773820001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_50
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 409
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8425dd2f6e06cb4e0800000000000000
+      internalID: -1964588792407043512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_51
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 372
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1d459c520ff85ce0800000000000000
+      internalID: -1416101697199715042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_52
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 371
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81c7ca4199a7b4690800000000000000
+      internalID: -7616859546871628776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_53
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 372
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e642b559a006dd250800000000000000
+      internalID: 5971034279534863470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_54
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 372
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58dc3dcd05a9dedc0800000000000000
+      internalID: -3608058054360969851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_55
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 372
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a03f7e3a2540b510800000000000000
+      internalID: 1562825118437028003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_56
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 372
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6667259891db9f270800000000000000
+      internalID: 8284860906900452966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_57
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 373
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c4049a49647e8340800000000000000
+      internalID: 4867956242805687491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_58
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 339
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 112df2565cc75cef0800000000000000
+      internalID: -88527430415822319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_59
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 339
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9bed0d8e761b3e00800000000000000
+      internalID: 1025438072945109918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_60
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 339
+        width: 6
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a223490d91cb52390800000000000000
+      internalID: -7843656356936273366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_61
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 340
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fff006cdd19e15e20800000000000000
+      internalID: 3337705113318854655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_62
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 340
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4abb7382af9f57a0800000000000000
+      internalID: -6386210226248631733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_63
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 340
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8059e090e403d9000800000000000000
+      internalID: 44244683061105928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_64
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 339
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c80ff9d5e125f4c60800000000000000
+      internalID: 7804546969629618316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_65
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 295
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f1598ffe4a008c30800000000000000
+      internalID: 4359495773705556472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_66
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 294
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1437be6e7b42d3ab0800000000000000
+      internalID: -5026821236803800255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_67
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 294
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e088b3fceebd97010800000000000000
+      internalID: 1187221795514320910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_68
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 296
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c39f0ed5f18972d0800000000000000
+      internalID: -3280447960570162231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_69
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 296
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2c89a6df1f7f5f0800000000000000
+      internalID: -722843144452259137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_70
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 296
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe0b24c1ac8df4660800000000000000
+      internalID: 7372349477597917423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_71
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 271
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e4c6ca1b73de210800000000000000
+      internalID: 1363807498404646547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_72
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 271
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3919574d315df210800000000000000
+      internalID: 1368339185422375231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_73
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 270
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 839f3b0607b7c4000800000000000000
+      internalID: 21527820818970936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_74
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 270
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62d6aec28c018b8c0800000000000000
+      internalID: -3983415418476139226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_75
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 271
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb0187c30f58a7210800000000000000
+      internalID: 1331523906694549695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_76
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 250
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ebf67da2b5de5bc0800000000000000
+      internalID: -3792358872808227871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_77
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 250
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d8cf86210cee71a0800000000000000
+      internalID: -6809746096851531567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_78
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 250
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f78ba865132c96a90800000000000000
+      internalID: -7320106202152912769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_79
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 248
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4edfd6113c1c82020800000000000000
+      internalID: 2317315051837324772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_80
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 248
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f963f656da43ef210800000000000000
+      internalID: 1368589256102983327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_81
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 248
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 601c9807ee1317bd0800000000000000
+      internalID: -2634269406874975994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_82
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 146
+        width: 74
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d82840dbf8a301fb0800000000000000
+      internalID: -4679175623812021619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_83
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 145
+        width: 76
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f4db56724e90b50800000000000000
+      internalID: 6560025190103600979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_84
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 30
+        width: 81
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 366d66f66be327180800000000000000
+      internalID: -9119157342197852573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomberman2Sheet1_85
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 29
+        width: 82
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9678942d651c4340800000000000000
+      internalID: 4849274457280771738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bomberman2Sheet1_0: -6672402446214207631
+      Bomberman2Sheet1_1: -5451605610735063146
+      Bomberman2Sheet1_10: -29080252603635619
+      Bomberman2Sheet1_11: 5903662216003280139
+      Bomberman2Sheet1_12: -4781322125027849301
+      Bomberman2Sheet1_13: -4658118022461017445
+      Bomberman2Sheet1_14: 7022199972006614910
+      Bomberman2Sheet1_15: 8797442678244831995
+      Bomberman2Sheet1_16: 2205746586058251361
+      Bomberman2Sheet1_17: 4739211743083888383
+      Bomberman2Sheet1_18: 6621866611571803918
+      Bomberman2Sheet1_19: -6354727328911778403
+      Bomberman2Sheet1_2: 6008511022458397178
+      Bomberman2Sheet1_20: 3171538844381666972
+      Bomberman2Sheet1_21: 4194664505780889975
+      Bomberman2Sheet1_22: -7483871493873903237
+      Bomberman2Sheet1_23: -2853984613312859535
+      Bomberman2Sheet1_24: -6782656697058460330
+      Bomberman2Sheet1_25: -8960186792829315602
+      Bomberman2Sheet1_26: -9002446626710350346
+      Bomberman2Sheet1_27: -276612067761786832
+      Bomberman2Sheet1_28: -8610806691178888989
+      Bomberman2Sheet1_29: -2296476826249113660
+      Bomberman2Sheet1_3: -6232451128122807219
+      Bomberman2Sheet1_30: -1920337442929037274
+      Bomberman2Sheet1_31: -2756578682967308529
+      Bomberman2Sheet1_32: 3531785546574697788
+      Bomberman2Sheet1_33: 3342353745226810473
+      Bomberman2Sheet1_34: 6417533865271045001
+      Bomberman2Sheet1_35: -5038956953296988736
+      Bomberman2Sheet1_36: -6412373237832205993
+      Bomberman2Sheet1_37: -3841149616803533101
+      Bomberman2Sheet1_38: -7688054592197763572
+      Bomberman2Sheet1_39: 1004693920209869147
+      Bomberman2Sheet1_4: -6448942676116915744
+      Bomberman2Sheet1_40: 4955761242555726643
+      Bomberman2Sheet1_41: -4462680060017201370
+      Bomberman2Sheet1_42: -2866143641209476176
+      Bomberman2Sheet1_43: -2286243625153635977
+      Bomberman2Sheet1_44: 6991413292822383390
+      Bomberman2Sheet1_45: 3042794175756376528
+      Bomberman2Sheet1_46: 3742642753733349771
+      Bomberman2Sheet1_47: -4325601779255380
+      Bomberman2Sheet1_48: 4650944919906391772
+      Bomberman2Sheet1_49: -4942203461773820001
+      Bomberman2Sheet1_5: 8711183985869169430
+      Bomberman2Sheet1_50: -1964588792407043512
+      Bomberman2Sheet1_51: -1416101697199715042
+      Bomberman2Sheet1_52: -7616859546871628776
+      Bomberman2Sheet1_53: 5971034279534863470
+      Bomberman2Sheet1_54: -3608058054360969851
+      Bomberman2Sheet1_55: 1562825118437028003
+      Bomberman2Sheet1_56: 8284860906900452966
+      Bomberman2Sheet1_57: 4867956242805687491
+      Bomberman2Sheet1_58: -88527430415822319
+      Bomberman2Sheet1_59: 1025438072945109918
+      Bomberman2Sheet1_6: -5833197302169186556
+      Bomberman2Sheet1_60: -7843656356936273366
+      Bomberman2Sheet1_61: 3337705113318854655
+      Bomberman2Sheet1_62: -6386210226248631733
+      Bomberman2Sheet1_63: 44244683061105928
+      Bomberman2Sheet1_64: 7804546969629618316
+      Bomberman2Sheet1_65: 4359495773705556472
+      Bomberman2Sheet1_66: -5026821236803800255
+      Bomberman2Sheet1_67: 1187221795514320910
+      Bomberman2Sheet1_68: -3280447960570162231
+      Bomberman2Sheet1_69: -722843144452259137
+      Bomberman2Sheet1_7: 444872777212557312
+      Bomberman2Sheet1_70: 7372349477597917423
+      Bomberman2Sheet1_71: 1363807498404646547
+      Bomberman2Sheet1_72: 1368339185422375231
+      Bomberman2Sheet1_73: 21527820818970936
+      Bomberman2Sheet1_74: -3983415418476139226
+      Bomberman2Sheet1_75: 1331523906694549695
+      Bomberman2Sheet1_76: -3792358872808227871
+      Bomberman2Sheet1_77: -6809746096851531567
+      Bomberman2Sheet1_78: -7320106202152912769
+      Bomberman2Sheet1_79: 2317315051837324772
+      Bomberman2Sheet1_8: 7746213271600802977
+      Bomberman2Sheet1_80: 1368589256102983327
+      Bomberman2Sheet1_81: -2634269406874975994
+      Bomberman2Sheet1_82: -4679175623812021619
+      Bomberman2Sheet1_83: 6560025190103600979
+      Bomberman2Sheet1_84: -9119157342197852573
+      Bomberman2Sheet1_85: 4849274457280771738
+      Bomberman2Sheet1_9: 1586418666858152454
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
